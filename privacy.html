@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Redakto</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fff;
+      color: #333;
+      line-height: 1.6;
+    }
+    .container { max-width: 800px; margin: 0 auto; padding: 40px 24px; }
+    h1 { font-size: 32px; margin-bottom: 8px; }
+    .date { color: #999; font-size: 14px; margin-bottom: 32px; }
+    h2 { font-size: 20px; margin-top: 28px; margin-bottom: 12px; color: #333; }
+    p { margin: 8px 0; color: #555; }
+    ul { padding-left: 24px; margin: 8px 0; }
+    li { margin: 4px 0; color: #555; }
+    strong { color: #333; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      background: #f4f4f8;
+      padding: 1px 5px;
+      border-radius: 4px;
+    }
+    footer { text-align: center; padding: 40px 0; color: #999; font-size: 13px; }
+    a { color: #3b4cca; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="date">Last updated: July 25, 2026</p>
+
+    <p><strong>Redakto</strong> ("the Extension") is committed to protecting your privacy. This policy describes how the Extension handles your data — in short, it doesn't collect any.</p>
+
+    <h2>Data Collection</h2>
+    <p><strong>The Extension does NOT collect, transmit, sell, or share any personal data, with anyone, ever.</strong></p>
+    <p>Redakto has no server, no backend, and no analytics of any kind. Every correction runs entirely <strong>on your device</strong>:</p>
+    <ul>
+      <li>The text you ask Redakto to fix is read from the field you're editing and passed directly to Chrome's built-in <strong>Gemini Nano</strong> model (the Prompt API), which runs locally on your computer.</li>
+      <li>The corrected text is written back into that same field. Nothing about it — not the original, not the correction, not even the fact that you used the extension — is ever sent anywhere.</li>
+      <li>Redakto makes <strong>zero network requests</strong>. You can verify this yourself in your browser's DevTools Network tab while using it.</li>
+    </ul>
+
+    <h2>What Data Is Stored Locally</h2>
+    <p>The Extension uses <code>chrome.storage.local</code> to save the following, <strong>on your device only</strong>:</p>
+    <ul>
+      <li><strong>Your preferences</strong>: interface language, correction language, default correction mode, and the minimum number of characters before the correction button appears.</li>
+      <li><strong>Sites where you turned the extension off</strong>, so that choice is remembered.</li>
+      <li><strong>A performance number</strong> (characters corrected per second), measured automatically from your own corrections, used only to estimate how long the next correction will take. It reflects your device's speed, not anything about you.</li>
+    </ul>
+    <p>None of this ever leaves your browser. You can clear it at any time from Chrome's extension settings, or by uninstalling the extension.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><code>storage</code> — to save the preferences listed above, locally.</li>
+      <li><code>activeTab</code> — used only when you open the extension's popup, to show which site you're currently on and let you turn Redakto off for that site.</li>
+      <li>Access to run on web pages — needed because Redakto's entire purpose is to offer text corrections on whatever page you're typing in. It only ever reads the text field you're actively editing; it does not read the rest of the page, your cookies, or your browsing history.</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>None. Redakto does not communicate with any external service, API, or server.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>Any future changes will be posted on this page.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Open an issue on the <a href="https://github.com/Seeeeeck/redakto-site">GitHub repository</a>.</p>
+
+    <footer>
+      <p>Redakto</p>
+    </footer>
+  </div>
+</body>
+</html>
